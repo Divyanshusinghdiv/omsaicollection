@@ -1,0 +1,2073 @@
+[
+  {
+    "id": "prod_1",
+    "name": "Achkan for Wedding",
+    "description": "Premium quality achkan for wedding crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 4831,
+    "originalPrice": 6641,
+    "images": [
+      "/products/Achkan for Wedding#achkan #photo #rajputna #outfit #Store 🏬 Om Sai collection By -Abhishek Sing (1).jpg",
+      "/products/Achkan for Wedding#achkan #photo #rajputna #outfit #Store 🏬 Om Sai collection By -Abhishek Sing (2).jpg",
+      "/products/Achkan for Wedding#achkan #photo #rajputna #outfit #Store 🏬 Om Sai collection By -Abhishek Sing.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 5,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.7",
+    "reviews": 29
+  },
+  {
+    "id": "prod_4",
+    "name": "Banna ji",
+    "description": "Premium quality banna ji crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 3802,
+    "originalPrice": 4846,
+    "images": [
+      "/products/Banna ji🧿#rajputana_attitude #post #wedding #pic (1).jpg",
+      "/products/Banna ji🧿#rajputana_attitude #post #wedding #pic.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.0",
+    "reviews": 30
+  },
+  {
+    "id": "prod_6",
+    "name": "Banna sha",
+    "description": "Premium quality banna sha crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1646,
+    "originalPrice": 2036,
+    "images": [
+      "/products/Banna sha 🙏🛍️ #rajputna #collection (1).jpg",
+      "/products/Banna sha 🙏🛍️ #rajputna #collection (2).jpg",
+      "/products/Banna sha 🙏🛍️ #rajputna #collection (3).jpg",
+      "/products/Banna sha 🙏🛍️ #rajputna #collection.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 5,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.4",
+    "reviews": 7
+  },
+  {
+    "id": "prod_10",
+    "name": "Best cloths for Wedding Jai Rajputana",
+    "description": "Premium quality best cloths for wedding jai rajputana crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 3068,
+    "originalPrice": 3877,
+    "images": [
+      "/products/Best cloths for Wedding Jai Rajputana ⚔️🙏#rajputana #clothes (1).jpg",
+      "/products/Best cloths for Wedding Jai Rajputana ⚔️🙏#rajputana #clothes (2).jpg",
+      "/products/Best cloths for Wedding Jai Rajputana ⚔️🙏#rajputana #clothes (3).jpg",
+      "/products/Best cloths for Wedding Jai Rajputana ⚔️🙏#rajputana #clothes.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 7,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 17
+  },
+  {
+    "id": "prod_14",
+    "name": "Bush Coats colour available",
+    "description": "Premium quality bush coats colour available crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1953,
+    "originalPrice": 2655,
+    "images": [
+      "/products/Bush Coats colour available (1).jpg",
+      "/products/Bush Coats colour available (2).jpg",
+      "/products/Bush Coats colour available (3).jpg",
+      "/products/Bush Coats colour available.jpg"
+    ],
+    "category": "shirts",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 14,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "shirts",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.6",
+    "reviews": 34
+  },
+  {
+    "id": "prod_18",
+    "name": "Bush coat Re stock Size M to xxl .",
+    "description": "Premium quality bush coat re stock size m to xxl . crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 2061,
+    "originalPrice": 2697,
+    "images": [
+      "/products/Bush coat Re stock Size M to xxl .#post #rajput #clothes #fyp (1).jpg",
+      "/products/Bush coat Re stock Size M to xxl .#post #rajput #clothes #fyp (2).jpg",
+      "/products/Bush coat Re stock Size M to xxl .#post #rajput #clothes #fyp (3).jpg",
+      "/products/Bush coat Re stock Size M to xxl .#post #rajput #clothes #fyp (4).jpg",
+      "/products/Bush coat Re stock Size M to xxl .#post #rajput #clothes #fyp (5).jpg",
+      "/products/Bush coat Re stock Size M to xxl .#post #rajput #clothes #fyp.jpg"
+    ],
+    "category": "shirts",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 23,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "shirts",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.5",
+    "reviews": 23
+  },
+  {
+    "id": "prod_24",
+    "name": "Cigar Pockets .",
+    "description": "Premium quality cigar pockets . crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 3715,
+    "originalPrice": 4810,
+    "images": [
+      "/products/Cigar Pockets .#cloth #rajputana #store #wedding #collection #post (1).jpg",
+      "/products/Cigar Pockets .#cloth #rajputana #store #wedding #collection #post (2).jpg",
+      "/products/Cigar Pockets .#cloth #rajputana #store #wedding #collection #post.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 5,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 24
+  },
+  {
+    "id": "prod_27",
+    "name": "DOUBLE -Breasted new Arrivals .",
+    "description": "Premium quality double -breasted new arrivals . crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1656,
+    "originalPrice": 2309,
+    "images": [
+      "/products/DOUBLE -Breasted new Arrivals .#nagode #satna #madhyapradesh #rajputana (1).jpg",
+      "/products/DOUBLE -Breasted new Arrivals .#nagode #satna #madhyapradesh #rajputana (2).jpg",
+      "/products/DOUBLE -Breasted new Arrivals .#nagode #satna #madhyapradesh #rajputana.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 8,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.5",
+    "reviews": 53
+  },
+  {
+    "id": "prod_30",
+    "name": "Do Visit our",
+    "description": "Premium quality do visit our crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 4838,
+    "originalPrice": 6339,
+    "images": [
+      "/products/Do Visit our store for wedding collection ☎️ 9329532002#rajputna #nagod #satna #rewa #fyp #insta (1).jpg",
+      "/products/Do Visit our store for wedding collection ☎️ 9329532002#rajputna #nagod #satna #rewa #fyp #insta (2).jpg",
+      "/products/Do Visit our store for wedding collection ☎️ 9329532002#rajputna #nagod #satna #rewa #fyp #insta.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 26
+  },
+  {
+    "id": "prod_33",
+    "name": "Engagement outfit 🦅",
+    "description": "Premium quality engagement outfit 🦅 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 7563,
+    "originalPrice": 9725,
+    "images": [
+      "/products/Engagement outfit 🦅#nagod #satna #madhyapradesh #rajput #wedding (1).jpg",
+      "/products/Engagement outfit 🦅#nagod #satna #madhyapradesh #rajput #wedding (2).jpg",
+      "/products/Engagement outfit 🦅#nagod #satna #madhyapradesh #rajput #wedding.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.3",
+    "reviews": 47
+  },
+  {
+    "id": "prod_36",
+    "name": "Gorkha Trousers",
+    "description": "Premium quality gorkha trousers crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1762,
+    "originalPrice": 2247,
+    "images": [
+      "/products/Gorkha Trousers#post #rajputna (1).jpg",
+      "/products/Gorkha Trousers#post #rajputna (2).jpg",
+      "/products/Gorkha Trousers#post #rajputna.jpg"
+    ],
+    "category": "pants",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 8,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "pants",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "5.0",
+    "reviews": 22
+  },
+  {
+    "id": "prod_39",
+    "name": "Groom Outfit .",
+    "description": "Premium quality groom outfit . crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 2621,
+    "originalPrice": 3909,
+    "images": [
+      "/products/Groom Outfit .#rajputana_attitude #wedding #outfit #pictures (1).jpg",
+      "/products/Groom Outfit .#rajputana_attitude #wedding #outfit #pictures.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 7,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.7",
+    "reviews": 25
+  },
+  {
+    "id": "prod_41",
+    "name": "Groom Outfit .Designer-Abh",
+    "description": "Premium quality groom outfit .designer-abh crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 5482,
+    "originalPrice": 7023,
+    "images": [
+      "/products/Groom Outfit .Designer-Abh.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.2",
+    "reviews": 8
+  },
+  {
+    "id": "prod_42",
+    "name": "Groom Outfit .Designer-Abh4",
+    "description": "Premium quality groom outfit .designer-abh4 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 3270,
+    "originalPrice": 4635,
+    "images": [
+      "/products/Groom Outfit .Designer-Abh4.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 21
+  },
+  {
+    "id": "prod_43",
+    "name": "Groom Outfit .Designer-Abh7",
+    "description": "Premium quality groom outfit .designer-abh7 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 7385,
+    "originalPrice": 9170,
+    "images": [
+      "/products/Groom Outfit .Designer-Abh7.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 5
+  },
+  {
+    "id": "prod_44",
+    "name": "Groom Outfit .Designerversion 1",
+    "description": "Premium quality groom outfit .designerversion 1 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 5119,
+    "originalPrice": 6539,
+    "images": [
+      "/products/Groom Outfit .Designerversion 1.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.4",
+    "reviews": 31
+  },
+  {
+    "id": "prod_45",
+    "name": "Groom Outfit .Designerversion 2",
+    "description": "Premium quality groom outfit .designerversion 2 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 5405,
+    "originalPrice": 6559,
+    "images": [
+      "/products/Groom Outfit .Designerversion 2.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 18,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.4",
+    "reviews": 10
+  },
+  {
+    "id": "prod_46",
+    "name": "Groom Outfit .Designerversion 3",
+    "description": "Premium quality groom outfit .designerversion 3 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 4494,
+    "originalPrice": 6190,
+    "images": [
+      "/products/Groom Outfit .Designerversion 3.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.5",
+    "reviews": 19
+  },
+  {
+    "id": "prod_47",
+    "name": "Gun Pocket. Size M -xl",
+    "description": "Premium quality gun pocket. size m -xl crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1674,
+    "originalPrice": 2373,
+    "images": [
+      "/products/Gun Pocket. Size M -xl#post #instagram (1).jpg",
+      "/products/Gun Pocket. Size M -xl#post #instagram (2).jpg",
+      "/products/Gun Pocket. Size M -xl#post #instagram (3).jpg",
+      "/products/Gun Pocket. Size M -xl#post #instagram.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 10,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 25
+  },
+  {
+    "id": "prod_51",
+    "name": "Heritage outfit 1",
+    "description": "Premium quality heritage outfit 1 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1754,
+    "originalPrice": 2532,
+    "images": [
+      "/products/Heritage outfit 1.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 5,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.9",
+    "reviews": 10
+  },
+  {
+    "id": "prod_52",
+    "name": "Heritage outfit 🦅",
+    "description": "Premium quality heritage outfit 🦅 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1878,
+    "originalPrice": 2583,
+    "images": [
+      "/products/Heritage outfit 🦅⚔️#nagod #satna #post #rajputna #outfit #tranding (1).jpg",
+      "/products/Heritage outfit 🦅⚔️#nagod #satna #post #rajputna #outfit #tranding (2).jpg",
+      "/products/Heritage outfit 🦅⚔️#nagod #satna #post #rajputna #outfit #tranding (3).jpg",
+      "/products/Heritage outfit 🦅⚔️#nagod #satna #post #rajputna #outfit #tranding (4).jpg",
+      "/products/Heritage outfit 🦅⚔️#nagod #satna #post #rajputna #outfit #tranding.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 20,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.7",
+    "reviews": 7
+  },
+  {
+    "id": "prod_57",
+    "name": "Heritage outfit.",
+    "description": "Premium quality heritage outfit. crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1616,
+    "originalPrice": 2382,
+    "images": [
+      "/products/Heritage outfit..jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 21,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.4",
+    "reviews": 7
+  },
+  {
+    "id": "prod_58",
+    "name": "Heritage outfit2",
+    "description": "Premium quality heritage outfit2 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1979,
+    "originalPrice": 2597,
+    "images": [
+      "/products/Heritage outfit2.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.2",
+    "reviews": 45
+  },
+  {
+    "id": "prod_59",
+    "name": "Heritage outfit3",
+    "description": "Premium quality heritage outfit3 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1562,
+    "originalPrice": 2068,
+    "images": [
+      "/products/Heritage outfit3.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.5",
+    "reviews": 20
+  },
+  {
+    "id": "prod_60",
+    "name": "Hunting 4 pocket new Arrivals Size M,L,Xl,XXL",
+    "description": "Premium quality hunting 4 pocket new arrivals size m,l,xl,xxl crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 2195,
+    "originalPrice": 3229,
+    "images": [
+      "/products/Hunting 4 pocket new Arrivals Size M,L,Xl,XXL#nagod #post #rajputi #trendingpics (1).jpg",
+      "/products/Hunting 4 pocket new Arrivals Size M,L,Xl,XXL#nagod #post #rajputi #trendingpics (2).jpg",
+      "/products/Hunting 4 pocket new Arrivals Size M,L,Xl,XXL#nagod #post #rajputi #trendingpics.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 15,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.6",
+    "reviews": 39
+  },
+  {
+    "id": "prod_63",
+    "name": "Hunting Blazer 4 different options .",
+    "description": "Premium quality hunting blazer 4 different options . crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1994,
+    "originalPrice": 2904,
+    "images": [
+      "/products/Hunting Blazer 4 different options .#rajputna #outfitoftheday #post #photo #nagod #satna #rewa (1).jpg",
+      "/products/Hunting Blazer 4 different options .#rajputna #outfitoftheday #post #photo #nagod #satna #rewa (2).jpg",
+      "/products/Hunting Blazer 4 different options .#rajputna #outfitoftheday #post #photo #nagod #satna #rewa (3).jpg",
+      "/products/Hunting Blazer 4 different options .#rajputna #outfitoftheday #post #photo #nagod #satna #rewa.jpg"
+    ],
+    "category": "shirts",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 12,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "shirts",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.9",
+    "reviews": 20
+  },
+  {
+    "id": "prod_67",
+    "name": "Hunting Blazer is my power suite Rajputana Outfit , old man Looks Blazer.",
+    "description": "Premium quality hunting blazer is my power suite rajputana outfit , old man looks blazer. crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 2758,
+    "originalPrice": 3595,
+    "images": [
+      "/products/Hunting Blazer is my power suite ⚔️Rajputana Outfit , old man Looks Blazer.#rajputanastyle #blaz (1).jpg",
+      "/products/Hunting Blazer is my power suite ⚔️Rajputana Outfit , old man Looks Blazer.#rajputanastyle #blaz.jpg"
+    ],
+    "category": "shirts",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue"
+    ],
+    "tags": [
+      "shirts",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.8",
+    "reviews": 14
+  },
+  {
+    "id": "prod_69",
+    "name": "Hunting Half Jacket .",
+    "description": "Premium quality hunting half jacket . crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1440,
+    "originalPrice": 2107,
+    "images": [
+      "/products/Hunting Half Jacket .#half #jacket (1).jpg",
+      "/products/Hunting Half Jacket .#half #jacket (2).jpg",
+      "/products/Hunting Half Jacket .#half #jacket.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 15,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.9",
+    "reviews": 53
+  },
+  {
+    "id": "prod_72",
+    "name": "Hunting Kurta Size M,L,XL,XXL",
+    "description": "Premium quality hunting kurta size m,l,xl,xxl crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1445,
+    "originalPrice": 2019,
+    "images": [
+      "/products/Hunting Kurta Size M,L,XL,XXL#nagod #satna #madhyapradesh #rajputana_attitude #clothes #viralpos (1).jpg",
+      "/products/Hunting Kurta Size M,L,XL,XXL#nagod #satna #madhyapradesh #rajputana_attitude #clothes #viralpos (2).jpg",
+      "/products/Hunting Kurta Size M,L,XL,XXL#nagod #satna #madhyapradesh #rajputana_attitude #clothes #viralpos (3).jpg",
+      "/products/Hunting Kurta Size M,L,XL,XXL#nagod #satna #madhyapradesh #rajputana_attitude #clothes #viralpos.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 23,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "5.0",
+    "reviews": 42
+  },
+  {
+    "id": "prod_76",
+    "name": "Hunting Kurta for summer Season.",
+    "description": "Premium quality hunting kurta for summer season. crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 6587,
+    "originalPrice": 8989,
+    "images": [
+      "/products/Hunting Kurta for summer Season.#post #nagod #satna #madhyapradesh #rajputwedding #kurtapajama (1).jpg",
+      "/products/Hunting Kurta for summer Season.#post #nagod #satna #madhyapradesh #rajputwedding #kurtapajama (2).jpg",
+      "/products/Hunting Kurta for summer Season.#post #nagod #satna #madhyapradesh #rajputwedding #kurtapajama (3).jpg",
+      "/products/Hunting Kurta for summer Season.#post #nagod #satna #madhyapradesh #rajputwedding #kurtapajama (4).jpg",
+      "/products/Hunting Kurta for summer Season.#post #nagod #satna #madhyapradesh #rajputwedding #kurtapajama.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 17,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.7",
+    "reviews": 54
+  },
+  {
+    "id": "prod_81",
+    "name": "Hunting kurta Size M-XXL.",
+    "description": "Premium quality hunting kurta size m-xxl. crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1722,
+    "originalPrice": 2488,
+    "images": [
+      "/products/Hunting kurta Size M-XXL.#nagod #satna #madyapradesh #fyp #post #rajputanastyle #rajputna . (1).jpg",
+      "/products/Hunting kurta Size M-XXL.#nagod #satna #madyapradesh #fyp #post #rajputanastyle #rajputna . (2).jpg",
+      "/products/Hunting kurta Size M-XXL.#nagod #satna #madyapradesh #fyp #post #rajputanastyle #rajputna . (3).jpg",
+      "/products/Hunting kurta Size M-XXL.#nagod #satna #madyapradesh #fyp #post #rajputanastyle #rajputna . (4).jpg",
+      "/products/Hunting kurta Size M-XXL.#nagod #satna #madyapradesh #fyp #post #rajputanastyle #rajputna ..jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 11,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.8",
+    "reviews": 20
+  },
+  {
+    "id": "prod_86",
+    "name": "Hunting shirts 👔 new collection",
+    "description": "Premium quality hunting shirts 👔 new collection crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1943,
+    "originalPrice": 2844,
+    "images": [
+      "/products/Hunting shirts 👔 new collection #rajputna #colthing (1).jpg",
+      "/products/Hunting shirts 👔 new collection #rajputna #colthing (2).jpg",
+      "/products/Hunting shirts 👔 new collection #rajputna #colthing (3).jpg",
+      "/products/Hunting shirts 👔 new collection #rajputna #colthing.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.5",
+    "reviews": 11
+  },
+  {
+    "id": "prod_90",
+    "name": "It’s a new era in fashion, there are no rules…..Jai Rajputana",
+    "description": "Premium quality it’s a new era in fashion, there are no rules…..jai rajputana crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1144,
+    "originalPrice": 1683,
+    "images": [
+      "/products/It’s a new era in fashion, there are no rules…..Jai Rajputana ⚔️ (1).jpg",
+      "/products/It’s a new era in fashion, there are no rules…..Jai Rajputana ⚔️ (2).jpg",
+      "/products/It’s a new era in fashion, there are no rules…..Jai Rajputana ⚔️.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.0",
+    "reviews": 26
+  },
+  {
+    "id": "prod_93",
+    "name": "Jai Rajputana",
+    "description": "Premium quality jai rajputana crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1934,
+    "originalPrice": 2387,
+    "images": [
+      "/products/Jai Rajputana (1).jpg",
+      "/products/Jai Rajputana (2).jpg",
+      "/products/Jai Rajputana.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 17,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.5",
+    "reviews": 19
+  },
+  {
+    "id": "prod_95",
+    "name": "Jai Rajputana Hunting new trending Article 🐅",
+    "description": "Premium quality jai rajputana hunting new trending article 🐅 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 2004,
+    "originalPrice": 2490,
+    "images": [
+      "/products/Jai Rajputana Hunting new trending Article 🐅 #nagod #satna #rewa#madhyapradesh #rajputana_attit (1).jpg",
+      "/products/Jai Rajputana Hunting new trending Article 🐅 #nagod #satna #rewa#madhyapradesh #rajputana_attit (2).jpg",
+      "/products/Jai Rajputana Hunting new trending Article 🐅 #nagod #satna #rewa#madhyapradesh #rajputana_attit (3).jpg",
+      "/products/Jai Rajputana Hunting new trending Article 🐅 #nagod #satna #rewa#madhyapradesh #rajputana_attit (4).jpg",
+      "/products/Jai Rajputana Hunting new trending Article 🐅 #nagod #satna #rewa#madhyapradesh #rajputana_attit (5).jpg",
+      "/products/Jai Rajputana Hunting new trending Article 🐅 #nagod #satna #rewa#madhyapradesh #rajputana_attit.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 14,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 5
+  },
+  {
+    "id": "prod_102",
+    "name": "Kasida work Jodpuri ♾️",
+    "description": "Premium quality kasida work jodpuri ♾️ crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 6886,
+    "originalPrice": 10066,
+    "images": [
+      "/products/Kasida work Jodpuri ♾️🧿 #jodpurisuit #weddingoutfit #rajputanastyle #post #insagram (1).jpg",
+      "/products/Kasida work Jodpuri ♾️🧿 #jodpurisuit #weddingoutfit #rajputanastyle #post #insagram (2).jpg",
+      "/products/Kasida work Jodpuri ♾️🧿 #jodpurisuit #weddingoutfit #rajputanastyle #post #insagram.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 10,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 21
+  },
+  {
+    "id": "prod_105",
+    "name": "Looks mattre 🙌🏻",
+    "description": "Premium quality looks mattre 🙌🏻 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1992,
+    "originalPrice": 2421,
+    "images": [
+      "/products/Looks mattre 🙌🏻#rajputanastyle #photo #blazer (1).jpg",
+      "/products/Looks mattre 🙌🏻#rajputanastyle #photo #blazer (2).jpg",
+      "/products/Looks mattre 🙌🏻#rajputanastyle #photo #blazer (3).jpg",
+      "/products/Looks mattre 🙌🏻#rajputanastyle #photo #blazer.jpg"
+    ],
+    "category": "shirts",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "shirts",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.6",
+    "reviews": 6
+  },
+  {
+    "id": "prod_109",
+    "name": "My Favourite Outfit all Time 🦁",
+    "description": "Premium quality my favourite outfit all time 🦁 crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 2425,
+    "originalPrice": 3368,
+    "images": [
+      "/products/My Favourite  Outfit all Time 🦁⚔️#rajputanastyle #cloth #mansion #photography (1).jpg",
+      "/products/My Favourite  Outfit all Time 🦁⚔️#rajputanastyle #cloth #mansion #photography (2).jpg",
+      "/products/My Favourite  Outfit all Time 🦁⚔️#rajputanastyle #cloth #mansion #photography (3).jpg",
+      "/products/My Favourite  Outfit all Time 🦁⚔️#rajputanastyle #cloth #mansion #photography.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 10,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.5",
+    "reviews": 21
+  },
+  {
+    "id": "prod_113",
+    "name": "New Arrival Half Shirt 🫶🏻 Size M,L,Xl",
+    "description": "Premium quality new arrival half shirt 🫶🏻 size m,l,xl crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 2339,
+    "originalPrice": 3172,
+    "images": [
+      "/products/New Arrival Half Shirt 🫶🏻 Size M,L,Xl#trendingpost #viralpost (1).jpg",
+      "/products/New Arrival Half Shirt 🫶🏻 Size M,L,Xl#trendingpost #viralpost (2).jpg",
+      "/products/New Arrival Half Shirt 🫶🏻 Size M,L,Xl#trendingpost #viralpost.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 37
+  },
+  {
+    "id": "prod_116",
+    "name": "New Arrival with Black outfits combination .",
+    "description": "Premium quality new arrival with black outfits combination . crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1270,
+    "originalPrice": 1776,
+    "images": [
+      "/products/New Arrival with Black  outfits combination .#cloth #trendalert #viralpost (1).jpg",
+      "/products/New Arrival with Black  outfits combination .#cloth #trendalert #viralpost (2).jpg",
+      "/products/New Arrival with Black  outfits combination .#cloth #trendalert #viralpost (3).jpg",
+      "/products/New Arrival with Black  outfits combination .#cloth #trendalert #viralpost.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 23,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.6",
+    "reviews": 22
+  },
+  {
+    "id": "prod_120",
+    "name": "New Arrivals",
+    "description": "Premium quality new arrivals crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1997,
+    "originalPrice": 2711,
+    "images": [
+      "/products/New Arrivals #post #rajput #collection #viral #insagram (1).jpg",
+      "/products/New Arrivals #post #rajput #collection #viral #insagram (2).jpg",
+      "/products/New Arrivals #post #rajput #collection #viral #insagram (3).jpg",
+      "/products/New Arrivals #post #rajput #collection #viral #insagram.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 8,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.8",
+    "reviews": 17
+  },
+  {
+    "id": "prod_124",
+    "name": "New Outfit for upcoming Wedding.",
+    "description": "Premium quality new outfit for upcoming wedding. crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 6506,
+    "originalPrice": 8097,
+    "images": [
+      "/products/New Outfit for upcoming Wedding.#rajputi #nagod #satna #rewa #rajputanastyle #post (1).jpg",
+      "/products/New Outfit for upcoming Wedding.#rajputi #nagod #satna #rewa #rajputanastyle #post (2).jpg",
+      "/products/New Outfit for upcoming Wedding.#rajputi #nagod #satna #rewa #rajputanastyle #post.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 21,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.3",
+    "reviews": 10
+  },
+  {
+    "id": "prod_127",
+    "name": "New Sanganeri shirts 🦅.",
+    "description": "Premium quality new sanganeri shirts 🦅. crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 847,
+    "originalPrice": 1146,
+    "images": [
+      "/products/New Sanganeri shirts ⚔️🦅.#rajputna #shirt #photo (1).jpg",
+      "/products/New Sanganeri shirts ⚔️🦅.#rajputna #shirt #photo (2).jpg",
+      "/products/New Sanganeri shirts ⚔️🦅.#rajputna #shirt #photo (3).jpg",
+      "/products/New Sanganeri shirts ⚔️🦅.#rajputna #shirt #photo.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 14,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.3",
+    "reviews": 13
+  },
+  {
+    "id": "prod_131",
+    "name": "Rajputana Dress for Wedding",
+    "description": "Premium quality rajputana dress for wedding crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 7991,
+    "originalPrice": 10202,
+    "images": [
+      "/products/Rajputana Dress for Wedding #nagod #satna #post #wedding #rajputanastyle #rajputanaculture #wedd (1).jpg",
+      "/products/Rajputana Dress for Wedding #nagod #satna #post #wedding #rajputanastyle #rajputanaculture #wedd (2).jpg",
+      "/products/Rajputana Dress for Wedding #nagod #satna #post #wedding #rajputanastyle #rajputanaculture #wedd.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 7,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.3",
+    "reviews": 36
+  },
+  {
+    "id": "prod_134",
+    "name": "Rajputana Sword Nagod Riyasat",
+    "description": "Premium quality rajputana sword nagod riyasat crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1461,
+    "originalPrice": 2188,
+    "images": [
+      "/products/Rajputana Sword ⚔️ Nagod Riyasat #rajputana_attitude #sword #post (1).jpg",
+      "/products/Rajputana Sword ⚔️ Nagod Riyasat #rajputana_attitude #sword #post (2).jpg",
+      "/products/Rajputana Sword ⚔️ Nagod Riyasat #rajputana_attitude #sword #post.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 17,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.7",
+    "reviews": 23
+  },
+  {
+    "id": "prod_137",
+    "name": "Rajputana wedding",
+    "description": "Premium quality rajputana wedding crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 7923,
+    "originalPrice": 10343,
+    "images": [
+      "/products/Rajputana wedding Store 🏬.#wedding #cloth #store #nagod #satna #rewa #rajput (1).jpg",
+      "/products/Rajputana wedding Store 🏬.#wedding #cloth #store #nagod #satna #rewa #rajput (2).jpg",
+      "/products/Rajputana wedding Store 🏬.#wedding #cloth #store #nagod #satna #rewa #rajput (3).jpg",
+      "/products/Rajputana wedding Store 🏬.#wedding #cloth #store #nagod #satna #rewa #rajput (4).jpg",
+      "/products/Rajputana wedding Store 🏬.#wedding #cloth #store #nagod #satna #rewa #rajput.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 6,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.4",
+    "reviews": 9
+  },
+  {
+    "id": "prod_142",
+    "name": "Sanganari shirts new prints",
+    "description": "Premium quality sanganari shirts new prints crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1720,
+    "originalPrice": 2067,
+    "images": [
+      "/products/Sanganari shirts new prints #trendingnow (1).jpg",
+      "/products/Sanganari shirts new prints #trendingnow (2).jpg",
+      "/products/Sanganari shirts new prints #trendingnow (3).jpg",
+      "/products/Sanganari shirts new prints #trendingnow.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 6,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.2",
+    "reviews": 28
+  },
+  {
+    "id": "prod_146",
+    "name": "Sanganeri Shirt with best Color combination Trauser.",
+    "description": "Premium quality sanganeri shirt with best color combination trauser. crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1332,
+    "originalPrice": 1919,
+    "images": [
+      "/products/Sanganeri Shirt  with best Color combination Trauser.#nagod #satna #rewa #rajputana #cloth #post (1).jpg",
+      "/products/Sanganeri Shirt  with best Color combination Trauser.#nagod #satna #rewa #rajputana #cloth #post (2).jpg",
+      "/products/Sanganeri Shirt  with best Color combination Trauser.#nagod #satna #rewa #rajputana #cloth #post (3).jpg",
+      "/products/Sanganeri Shirt  with best Color combination Trauser.#nagod #satna #rewa #rajputana #cloth #post.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 6,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 20
+  },
+  {
+    "id": "prod_150",
+    "name": "Sanganeri shirt half sleevs size M to XXL",
+    "description": "Premium quality sanganeri shirt half sleevs size m to xxl crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 2330,
+    "originalPrice": 2938,
+    "images": [
+      "/products/Sanganeri shirt half sleevs size M to XXL (1).jpg",
+      "/products/Sanganeri shirt half sleevs size M to XXL (2).jpg",
+      "/products/Sanganeri shirt half sleevs size M to XXL (3).jpg",
+      "/products/Sanganeri shirt half sleevs size M to XXL (4).jpg",
+      "/products/Sanganeri shirt half sleevs size M to XXL (5).jpg",
+      "/products/Sanganeri shirt half sleevs size M to XXL (6).jpg",
+      "/products/Sanganeri shirt half sleevs size M to XXL (7).jpg",
+      "/products/Sanganeri shirt half sleevs size M to XXL (8).jpg",
+      "/products/Sanganeri shirt half sleevs size M to XXL.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 19,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.0",
+    "reviews": 42
+  },
+  {
+    "id": "prod_159",
+    "name": "Summer collection printed 🦌 Deer Shirt .",
+    "description": "Premium quality summer collection printed 🦌 deer shirt . crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1717,
+    "originalPrice": 2252,
+    "images": [
+      "/products/Summer collection printed 🦌 Deer Shirt .#post #virals #pictures #menswear (1).jpg",
+      "/products/Summer collection printed 🦌 Deer Shirt .#post #virals #pictures #menswear (2).jpg",
+      "/products/Summer collection printed 🦌 Deer Shirt .#post #virals #pictures #menswear (3).jpg",
+      "/products/Summer collection printed 🦌 Deer Shirt .#post #virals #pictures #menswear.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.9",
+    "reviews": 19
+  },
+  {
+    "id": "prod_163",
+    "name": "This shirts make me more comfortable few more added in my collection 🦅Size -M-XXLPlace - @oms",
+    "description": "Premium quality this shirts make me more comfortable few more added in my collection 🦅size -m-xxlplace - @oms crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 1304,
+    "originalPrice": 1752,
+    "images": [
+      "/products/This shirts make me more comfortable few more added in my collection ⚔️🦅Size -M-XXLPlace - @oms (1).jpg",
+      "/products/This shirts make me more comfortable few more added in my collection ⚔️🦅Size -M-XXLPlace - @oms (2).jpg",
+      "/products/This shirts make me more comfortable few more added in my collection ⚔️🦅Size -M-XXLPlace - @oms (3).jpg",
+      "/products/This shirts make me more comfortable few more added in my collection ⚔️🦅Size -M-XXLPlace - @oms (4).jpg",
+      "/products/This shirts make me more comfortable few more added in my collection ⚔️🦅Size -M-XXLPlace - @oms.jpg"
+    ],
+    "category": "kurtas",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 21,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "kurtas",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.5",
+    "reviews": 41
+  },
+  {
+    "id": "prod_168",
+    "name": "Vintage Hunting Style Blazer New Colour.",
+    "description": "Premium quality vintage hunting style blazer new colour. crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 3118,
+    "originalPrice": 4227,
+    "images": [
+      "/products/Vintage Hunting Style Blazer New Colour.#rajputna #new #arrivel #blezer #nagod #satna #rewa #mad (1).jpg",
+      "/products/Vintage Hunting Style Blazer New Colour.#rajputna #new #arrivel #blezer #nagod #satna #rewa #mad (2).jpg",
+      "/products/Vintage Hunting Style Blazer New Colour.#rajputna #new #arrivel #blezer #nagod #satna #rewa #mad (3).jpg",
+      "/products/Vintage Hunting Style Blazer New Colour.#rajputna #new #arrivel #blezer #nagod #satna #rewa #mad.jpg"
+    ],
+    "category": "shirts",
+    "isActive": true,
+    "isFeatured": true,
+    "stock": 8,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "shirts",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.4",
+    "reviews": 38
+  },
+  {
+    "id": "prod_172",
+    "name": "Visit our",
+    "description": "Premium quality visit our crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 5131,
+    "originalPrice": 6335,
+    "images": [
+      "/products/Visit our Store for wedding collection.#wedding #photo #collection (1).jpg",
+      "/products/Visit our Store for wedding collection.#wedding #photo #collection.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.7",
+    "reviews": 40
+  },
+  {
+    "id": "prod_174",
+    "name": "Wedding",
+    "description": "Premium quality wedding crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 6050,
+    "originalPrice": 7772,
+    "images": [
+      "/products/Wedding #rajputana #sherwani #post #wedding #dress (1).jpg",
+      "/products/Wedding #rajputana #sherwani #post #wedding #dress (2).jpg",
+      "/products/Wedding #rajputana #sherwani #post #wedding #dress.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.6",
+    "reviews": 7
+  },
+  {
+    "id": "prod_177",
+    "name": "Wedding Collection for Rajput जय राजपूतान",
+    "description": "Premium quality wedding collection for rajput जय राजपूतान crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 3469,
+    "originalPrice": 5013,
+    "images": [
+      "/products/Wedding Collection for Rajput ⚔️ जय राजपूतान #rajputna #cloth #photo #madhyapradesh #nagod #satn (1).jpg",
+      "/products/Wedding Collection for Rajput ⚔️ जय राजपूतान #rajputna #cloth #photo #madhyapradesh #nagod #satn (2).jpg",
+      "/products/Wedding Collection for Rajput ⚔️ जय राजपूतान #rajputna #cloth #photo #madhyapradesh #nagod #satn (3).jpg",
+      "/products/Wedding Collection for Rajput ⚔️ जय राजपूतान #rajputna #cloth #photo #madhyapradesh #nagod #satn.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 7,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.1",
+    "reviews": 35
+  },
+  {
+    "id": "prod_181",
+    "name": "Wedding Outfit ….. Groom set .",
+    "description": "Premium quality wedding outfit ….. groom set . crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 5055,
+    "originalPrice": 6957,
+    "images": [
+      "/products/Wedding Outfit ….. Groom set .#post #wedding #cloth (1).jpg",
+      "/products/Wedding Outfit ….. Groom set .#post #wedding #cloth (2).jpg",
+      "/products/Wedding Outfit ….. Groom set .#post #wedding #cloth.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 16,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.9",
+    "reviews": 43
+  },
+  {
+    "id": "prod_184",
+    "name": "wearing my culture with Pride Jai Rajputana.",
+    "description": "Premium quality wearing my culture with pride jai rajputana. crafted with traditional techniques. Perfect for weddings, festivals, and special occasions.",
+    "price": 5723,
+    "originalPrice": 7686,
+    "images": [
+      "/products/wearing my culture with Pride  Jai Rajputana. #rajputna #colthes #wedding #clothes #nagod #satna (1).jpg",
+      "/products/wearing my culture with Pride  Jai Rajputana. #rajputna #colthes #wedding #clothes #nagod #satna (2).jpg",
+      "/products/wearing my culture with Pride  Jai Rajputana. #rajputna #colthes #wedding #clothes #nagod #satna (3).jpg",
+      "/products/wearing my culture with Pride  Jai Rajputana. #rajputna #colthes #wedding #clothes #nagod #satna (4).jpg",
+      "/products/wearing my culture with Pride  Jai Rajputana. #rajputna #colthes #wedding #clothes #nagod #satna.jpg"
+    ],
+    "category": "sherwani",
+    "isActive": true,
+    "isFeatured": false,
+    "stock": 22,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Maroon",
+      "Navy Blue",
+      "Golden",
+      "Cream"
+    ],
+    "tags": [
+      "sherwani",
+      "traditional",
+      "wedding",
+      "festival"
+    ],
+    "rating": "4.3",
+    "reviews": 18
+  }
+]

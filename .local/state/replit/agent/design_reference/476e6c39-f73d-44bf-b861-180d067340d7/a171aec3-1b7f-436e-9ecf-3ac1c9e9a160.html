@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleKing - Premium Men's Traditional Wear</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'royal-blue': '#1A1E72',
+                        'warm-amber': '#FFB300',
+                        'light-grey': '#F7F7F7',
+                        'dark-slate': '#2E2E2E',
+                        'light-blue': '#E8F4FD'
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'inter': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="bg-light-grey font-inter text-dark-slate">
+
+<!-- @COMPONENT: Header [responsive navigation with logo, search, cart] -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+            <!-- Logo -->
+            <div class="flex-shrink-0">
+                <h1 class="text-2xl font-poppins font-bold text-royal-blue">StyleKing</h1>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="text-dark-slate hover:text-royal-blue transition-colors font-medium">Home</a>
+                <a href="#" class="text-dark-slate hover:text-royal-blue transition-colors font-medium">Categories</a>
+                <a href="#" class="text-dark-slate hover:text-royal-blue transition-colors font-medium">New Arrivals</a>
+                <a href="#" class="text-dark-slate hover:text-royal-blue transition-colors font-medium">Offers</a>
+            </nav>
+            
+            <!-- Search Bar -->
+            <div class="hidden md:flex flex-1 max-w-md mx-8">
+                <div class="relative w-full">
+                    <input type="text" placeholder="Search for shirts, kurtas, sherwanis..." 
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-royal-blue focus:border-transparent">
+                    <i class="fas fa-search absolute right-3 top-3 text-gray-400"></i>
+                </div>
+            </div>
+            
+            <!-- Right Icons -->
+            <div class="flex items-center space-x-4">
+                <button class="p-2 text-dark-slate hover:text-royal-blue transition-colors">
+                    <i class="fas fa-heart text-xl"></i>
+                </button>
+                <button class="p-2 text-dark-slate hover:text-royal-blue transition-colors relative">
+                    <i class="fas fa-shopping-cart text-xl"></i>
+                    <span class="absolute -top-1 -right-1 bg-warm-amber text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                </button>
+                <button class="p-2 text-dark-slate hover:text-royal-blue transition-colors">
+                    <i class="fas fa-user text-xl"></i>
+                </button>
+                <!-- Mobile menu button -->
+                <button class="md:hidden p-2 text-dark-slate hover:text-royal-blue transition-colors">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Search -->
+        <div class="md:hidden pb-4">
+            <div class="relative">
+                <input type="text" placeholder="Search products..." 
+                       class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-royal-blue focus:border-transparent">
+                <i class="fas fa-search absolute right-3 top-3 text-gray-400"></i>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- @END_COMPONENT: Header -->
+
+<!-- @COMPONENT: HeroBanner [featured promotional banner with CTA] -->
+<section class="relative overflow-hidden">
+    <!-- Festive Sale Hero Banner -->
+    <div class="relative h-64 md:h-96 bg-gradient-to-r from-royal-blue to-blue-600">
+        <!-- Traditional Indian festival decorative background -->
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <!-- Festival celebration with traditional decorations -->
+        <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&h=800" 
+             alt="Festival celebration with traditional decorations" 
+             class="absolute inset-0 w-full h-full object-cover" data-mock-image="true">
+        
+        <div class="relative z-10 h-full flex items-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="max-w-lg">
+                    <h2 class="text-3xl md:text-5xl font-poppins font-bold text-white mb-4">
+                        Festive Collection 2024
+                    </h2>
+                    <p class="text-lg md:text-xl text-white mb-6">
+                        Premium Traditional Wear for Every Celebration
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-warm-amber text-royal-blue px-8 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition-colors">
+                            Shop Collection
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-royal-blue transition-colors">
+                            View Offers
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- @END_COMPONENT: HeroBanner -->
+
+<!-- @COMPONENT: CategoryCarousel [horizontal scrolling category navigation] -->
+<section class="bg-white py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-poppins font-bold text-dark-slate mb-6">Shop by Category</h2>
+        
+        <!-- Category Cards -->
+        <div class="flex overflow-x-auto space-x-4 pb-4 scrollbar-hide">
+            <!-- @MAP: categories.map(category => ( -->
+            <div class="flex-shrink-0 w-32 text-center group cursor-pointer">
+                <!-- Traditional Indian formal wear and accessories -->
+                <div class="w-24 h-24 mx-auto bg-light-blue rounded-full flex items-center justify-center mb-3 group-hover:bg-royal-blue transition-colors">
+                    <i class="fas fa-tshirt text-2xl text-royal-blue group-hover:text-white"></i>
+                </div>
+                <p class="text-sm font-medium text-dark-slate">Shirts</p>
+            </div>
+            
+            <div class="flex-shrink-0 w-32 text-center group cursor-pointer">
+                <div class="w-24 h-24 mx-auto bg-light-blue rounded-full flex items-center justify-center mb-3 group-hover:bg-royal-blue transition-colors">
+                    <i class="fas fa-user-tie text-2xl text-royal-blue group-hover:text-white"></i>
+                </div>
+                <p class="text-sm font-medium text-dark-slate">Formal Wear</p>
+            </div>
+            
+            <div class="flex-shrink-0 w-32 text-center group cursor-pointer">
+                <div class="w-24 h-24 mx-auto bg-light-blue rounded-full flex items-center justify-center mb-3 group-hover:bg-royal-blue transition-colors">
+                    <i class="fas fa-dharmachakra text-2xl text-royal-blue group-hover:text-white"></i>
+                </div>
+                <p class="text-sm font-medium text-dark-slate">Kurtas</p>
+            </div>
+            
+            <div class="flex-shrink-0 w-32 text-center group cursor-pointer">
+                <div class="w-24 h-24 mx-auto bg-light-blue rounded-full flex items-center justify-center mb-3 group-hover:bg-royal-blue transition-colors">
+                    <i class="fas fa-crown text-2xl text-royal-blue group-hover:text-white"></i>
+                </div>
+                <p class="text-sm font-medium text-dark-slate">Sherwanis</p>
+            </div>
+            
+            <div class="flex-shrink-0 w-32 text-center group cursor-pointer">
+                <div class="w-24 h-24 mx-auto bg-light-blue rounded-full flex items-center justify-center mb-3 group-hover:bg-royal-blue transition-colors">
+                    <i class="fas fa-shoe-prints text-2xl text-royal-blue group-hover:text-white"></i>
+                </div>
+                <p class="text-sm font-medium text-dark-slate">Footwear</p>
+            </div>
+            
+            <div class="flex-shrink-0 w-32 text-center group cursor-pointer">
+                <div class="w-24 h-24 mx-auto bg-light-blue rounded-full flex items-center justify-center mb-3 group-hover:bg-royal-blue transition-colors">
+                    <i class="fas fa-gem text-2xl text-royal-blue group-hover:text-white"></i>
+                </div>
+                <p class="text-sm font-medium text-dark-slate">Accessories</p>
+            </div>
+            
+            <div class="flex-shrink-0 w-32 text-center group cursor-pointer">
+                <div class="w-24 h-24 mx-auto bg-warm-amber rounded-full flex items-center justify-center mb-3 group-hover:bg-yellow-400 transition-colors">
+                    <i class="fas fa-tags text-2xl text-white"></i>
+                </div>
+                <p class="text-sm font-medium text-dark-slate">Offers</p>
+            </div>
+            <!-- @END_MAP )) -->
+        </div>
+    </div>
+</section>
+<!-- @END_COMPONENT: CategoryCarousel -->
+
+<!-- @COMPONENT: FeaturedProducts [new arrivals and trending items] -->
+<section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between mb-8">
+            <h2 class="text-3xl font-poppins font-bold text-dark-slate">New Arrivals</h2>
+            <button class="text-royal-blue font-semibold hover:text-blue-800 transition-colors">
+                View All <i class="fas fa-arrow-right ml-1"></i>
+            </button>
+        </div>
+        
+        <!-- Product Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+            <!-- @MAP: newArrivals.map(product => ( -->
+            <!-- Product Card 1 -->
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer" data-bind="product.id">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- Elegant traditional white kurta with golden embroidery -->
+                    <img src="https://pixabay.com/get/g84931e73430d9a2465416abe3ea0de8e14fc3988c43eeeb958dc0607c98c4634b6a125db56c3de9ea8a027b06ea3320be288d4dccf1b6760b60a721beb2ef120_1280.jpg" 
+                         alt="White traditional kurta with golden embroidery" 
+                         class="w-full h-48 md:h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute top-2 left-2 bg-warm-amber text-white px-2 py-1 rounded text-xs font-medium">
+                        NEW
+                    </div>
+                    <button class="absolute top-2 right-2 w-8 h-8 bg-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fas fa-heart text-gray-400 hover:text-red-500 transition-colors"></i>
+                    </button>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-dark-slate mb-1 line-clamp-2" data-bind="product.name">Premium Cotton Kurta</h3>
+                    <p class="text-sm text-gray-600 mb-2" data-bind="product.brand">StyleKing</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-lg font-bold text-dark-slate" data-bind="product.price">₹2,499</span>
+                            <span class="text-sm text-gray-500 line-through" data-bind="product.originalPrice">₹3,999</span>
+                        </div>
+                        <span class="text-xs text-green-600 font-medium">38% OFF</span>
+                    </div>
+                    <div class="flex items-center mt-2">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star-half-alt text-xs"></i>
+                        </div>
+                        <span class="text-xs text-gray-600 ml-1">(124)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product Card 2 -->
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- Elegant navy blue formal shirt with premium fabric -->
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=500" 
+                         alt="Navy blue formal shirt with premium fabric" 
+                         class="w-full h-48 md:h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <button class="absolute top-2 right-2 w-8 h-8 bg-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fas fa-heart text-gray-400 hover:text-red-500 transition-colors"></i>
+                    </button>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-dark-slate mb-1 line-clamp-2">Formal Cotton Shirt</h3>
+                    <p class="text-sm text-gray-600 mb-2">StyleKing</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-lg font-bold text-dark-slate">₹1,299</span>
+                            <span class="text-sm text-gray-500 line-through">₹1,999</span>
+                        </div>
+                        <span class="text-xs text-green-600 font-medium">35% OFF</span>
+                    </div>
+                    <div class="flex items-center mt-2">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="far fa-star text-xs"></i>
+                        </div>
+                        <span class="text-xs text-gray-600 ml-1">(89)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product Card 3 -->
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- Ornate golden sherwani with intricate embroidery for weddings -->
+                    <img src="https://pixabay.com/get/gb273d6bda430ba4cf76c65517af111e3cb0fa071d90d533e0b5d5fdf0960d5327085695a0de5038d450b6f0b34f13ee1612c3d9e9b12bda81b02b7b5f6db02bf_1280.jpg" 
+                         alt="Golden sherwani with intricate embroidery for weddings" 
+                         class="w-full h-48 md:h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute top-2 left-2 bg-red-500 text-white px-2 py-1 rounded text-xs font-medium">
+                        TRENDING
+                    </div>
+                    <button class="absolute top-2 right-2 w-8 h-8 bg-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fas fa-heart text-gray-400 hover:text-red-500 transition-colors"></i>
+                    </button>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-dark-slate mb-1 line-clamp-2">Royal Wedding Sherwani</h3>
+                    <p class="text-sm text-gray-600 mb-2">StyleKing Premium</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-lg font-bold text-dark-slate">₹8,999</span>
+                            <span class="text-sm text-gray-500 line-through">₹12,999</span>
+                        </div>
+                        <span class="text-xs text-green-600 font-medium">31% OFF</span>
+                    </div>
+                    <div class="flex items-center mt-2">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                        </div>
+                        <span class="text-xs text-gray-600 ml-1">(156)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product Card 4 -->
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- Classic black formal trousers with perfect fit -->
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=500" 
+                         alt="Black formal trousers with perfect fit" 
+                         class="w-full h-48 md:h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <button class="absolute top-2 right-2 w-8 h-8 bg-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fas fa-heart text-gray-400 hover:text-red-500 transition-colors"></i>
+                    </button>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-dark-slate mb-1 line-clamp-2">Formal Trousers</h3>
+                    <p class="text-sm text-gray-600 mb-2">StyleKing</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-lg font-bold text-dark-slate">₹1,799</span>
+                            <span class="text-sm text-gray-500 line-through">₹2,499</span>
+                        </div>
+                        <span class="text-xs text-green-600 font-medium">28% OFF</span>
+                    </div>
+                    <div class="flex items-center mt-2">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="fas fa-star text-xs"></i>
+                            <i class="far fa-star text-xs"></i>
+                        </div>
+                        <span class="text-xs text-gray-600 ml-1">(67)</span>
+                    </div>
+                </div>
+            </div>
+            <!-- @END_MAP )) -->
+        </div>
+    </div>
+</section>
+<!-- @END_COMPONENT: FeaturedProducts -->
+
+<!-- @COMPONENT: PromoBanners [promotional sections and offers] -->
+<section class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Promo Banner 1 -->
+            <div class="relative h-64 rounded-xl overflow-hidden group cursor-pointer">
+                <!-- Festive Diwali sale banner with traditional decorations -->
+                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=400" 
+                     alt="Festive Diwali sale banner with traditional decorations" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                <div class="absolute inset-0 bg-gradient-to-r from-royal-blue/80 to-transparent"></div>
+                <div class="absolute inset-0 flex items-center">
+                    <div class="p-8">
+                        <h3 class="text-2xl md:text-3xl font-poppins font-bold text-white mb-2">
+                            Festive Collection
+                        </h3>
+                        <p class="text-white mb-4">Up to 50% OFF on Traditional Wear</p>
+                        <button class="bg-warm-amber text-royal-blue px-6 py-2 rounded-lg font-semibold hover:bg-yellow-400 transition-colors">
+                            Shop Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Promo Banner 2 -->
+            <div class="relative h-64 rounded-xl overflow-hidden group cursor-pointer">
+                <!-- Professional formal wear collection display -->
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=400" 
+                     alt="Professional formal wear collection display" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                <div class="absolute inset-0 bg-gradient-to-l from-gray-900/80 to-transparent"></div>
+                <div class="absolute inset-0 flex items-center justify-end">
+                    <div class="p-8 text-right">
+                        <h3 class="text-2xl md:text-3xl font-poppins font-bold text-white mb-2">
+                            Formal Essentials
+                        </h3>
+                        <p class="text-white mb-4">Complete Your Professional Look</p>
+                        <button class="bg-white text-royal-blue px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                            Explore
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- @END_COMPONENT: PromoBanners -->
+
+<!-- @COMPONENT: TrendingSection [popular and bestselling items] -->
+<section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between mb-8">
+            <h2 class="text-3xl font-poppins font-bold text-dark-slate">Trending Now</h2>
+            <button class="text-royal-blue font-semibold hover:text-blue-800 transition-colors">
+                View All <i class="fas fa-arrow-right ml-1"></i>
+            </button>
+        </div>
+        
+        <!-- Trending Products Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+            <!-- @MAP: trendingProducts.map(product => ( -->
+            <!-- Trending Item 1 -->
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- Maroon silk kurta with traditional patterns -->
+                    <img src="https://pixabay.com/get/g39b3ad41b63c5c335c70acd8699c6a6a13a5efc5158412417b56812ed61912ec59e50ba461d823731bf87e3046d906b0fe0c4d4d4d8907c3889a55edd7fb765f_1280.jpg" 
+                         alt="Maroon silk kurta with traditional patterns" 
+                         class="w-full h-32 md:h-40 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute top-1 left-1 bg-red-500 text-white px-1 py-0.5 rounded text-xs font-medium">
+                        HOT
+                    </div>
+                </div>
+                <div class="p-3">
+                    <h4 class="text-sm font-medium text-dark-slate line-clamp-2 mb-1">Silk Kurta</h4>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-bold text-dark-slate">₹1,899</span>
+                        <span class="text-xs text-green-600">25% OFF</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Trending Item 2 -->
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- White cotton dress shirt for formal occasions -->
+                    <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=400" 
+                         alt="White cotton dress shirt for formal occasions" 
+                         class="w-full h-32 md:h-40 object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-3">
+                    <h4 class="text-sm font-medium text-dark-slate line-clamp-2 mb-1">Dress Shirt</h4>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-bold text-dark-slate">₹999</span>
+                        <span class="text-xs text-green-600">20% OFF</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Additional trending items continue... -->
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- Ethnic jacket with intricate embroidery work -->
+                    <img src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=400" 
+                         alt="Ethnic jacket with intricate embroidery work" 
+                         class="w-full h-32 md:h-40 object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-3">
+                    <h4 class="text-sm font-medium text-dark-slate line-clamp-2 mb-1">Ethnic Jacket</h4>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-bold text-dark-slate">₹2,499</span>
+                        <span class="text-xs text-green-600">30% OFF</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- Traditional Indian footwear and accessories -->
+                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=400" 
+                         alt="Traditional Indian footwear and accessories" 
+                         class="w-full h-32 md:h-40 object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-3">
+                    <h4 class="text-sm font-medium text-dark-slate line-clamp-2 mb-1">Leather Shoes</h4>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-bold text-dark-slate">₹3,299</span>
+                        <span class="text-xs text-green-600">15% OFF</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- Stylish watch and accessories for men -->
+                    <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=400" 
+                         alt="Stylish watch and accessories for men" 
+                         class="w-full h-32 md:h-40 object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-3">
+                    <h4 class="text-sm font-medium text-dark-slate line-clamp-2 mb-1">Wrist Watch</h4>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-bold text-dark-slate">₹1,499</span>
+                        <span class="text-xs text-green-600">40% OFF</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-sm hover:shadow-lg transition-shadow group cursor-pointer">
+                <div class="relative overflow-hidden rounded-t-lg">
+                    <!-- Elegant tie and formal accessories collection -->
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=400" 
+                         alt="Elegant tie and formal accessories collection" 
+                         class="w-full h-32 md:h-40 object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-3">
+                    <h4 class="text-sm font-medium text-dark-slate line-clamp-2 mb-1">Silk Tie</h4>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm font-bold text-dark-slate">₹699</span>
+                        <span class="text-xs text-green-600">50% OFF</span>
+                    </div>
+                </div>
+            </div>
+            <!-- @END_MAP )) -->
+        </div>
+    </div>
+</section>
+<!-- @END_COMPONENT: TrendingSection -->
+
+<!-- @COMPONENT: NewsletterSignup [email subscription with benefits] -->
+<section class="bg-royal-blue py-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-poppins font-bold text-white mb-4">
+            Stay Updated with Latest Fashion
+        </h2>
+        <p class="text-lg text-gray-200 mb-8">
+            Get exclusive deals, new arrivals, and style tips delivered to your inbox
+        </p>
+        
+        <div class="max-w-md mx-auto flex gap-4">
+            <input type="email" placeholder="Enter your email" 
+                   class="flex-1 px-4 py-3 rounded-lg border-0 focus:ring-2 focus:ring-warm-amber focus:outline-none">
+            <button class="bg-warm-amber text-royal-blue px-6 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition-colors whitespace-nowrap">
+                Subscribe
+            </button>
+        </div>
+        
+        <p class="text-sm text-gray-300 mt-4">
+            * Get 10% off on your first order when you subscribe
+        </p>
+    </div>
+</section>
+<!-- @END_COMPONENT: NewsletterSignup -->
+
+<!-- @COMPONENT: Footer [links, contact info, social media] -->
+<footer class="bg-dark-slate text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <!-- Company Info -->
+            <div>
+                <h3 class="text-2xl font-poppins font-bold text-warm-amber mb-4">StyleKing</h3>
+                <p class="text-gray-300 mb-4">
+                    Premium traditional and formal wear for the modern Indian man. 
+                    Quality clothing that defines your style.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">
+                        <i class="fab fa-facebook-f text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">
+                        <i class="fab fa-youtube text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">About Us</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">Size Chart</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">Shipping Info</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">Return Policy</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">Track Order</a></li>
+                </ul>
+            </div>
+            
+            <!-- Categories -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Categories</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">Formal Shirts</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">Traditional Kurtas</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">Wedding Sherwanis</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">Formal Trousers</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-warm-amber transition-colors">Accessories</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+                <div class="space-y-3">
+                    <div class="flex items-center">
+                        <i class="fas fa-phone text-warm-amber mr-3"></i>
+                        <span class="text-gray-300">+91 9876543210</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-envelope text-warm-amber mr-3"></i>
+                        <span class="text-gray-300">support@styleking.com</span>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-map-marker-alt text-warm-amber mr-3 mt-1"></i>
+                        <span class="text-gray-300">123 Fashion Street, Mumbai, Maharashtra 400001</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fab fa-whatsapp text-warm-amber mr-3"></i>
+                        <span class="text-gray-300">WhatsApp Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-400 text-sm">
+                © 2024 StyleKing. All rights reserved.
+            </p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="text-gray-400 text-sm hover:text-warm-amber transition-colors">Privacy Policy</a>
+                <a href="#" class="text-gray-400 text-sm hover:text-warm-amber transition-colors">Terms of Service</a>
+                <a href="#" class="text-gray-400 text-sm hover:text-warm-amber transition-colors">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- @END_COMPONENT: Footer -->
+
+<!-- @COMPONENT: MobileBottomNav [sticky mobile navigation] -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 z-50">
+    <div class="grid grid-cols-4 h-16">
+        <button class="flex flex-col items-center justify-center space-y-1 text-royal-blue">
+            <i class="fas fa-home text-lg"></i>
+            <span class="text-xs font-medium">Home</span>
+        </button>
+        <button class="flex flex-col items-center justify-center space-y-1 text-gray-500 hover:text-royal-blue transition-colors">
+            <i class="fas fa-th-large text-lg"></i>
+            <span class="text-xs font-medium">Categories</span>
+        </button>
+        <button class="flex flex-col items-center justify-center space-y-1 text-gray-500 hover:text-royal-blue transition-colors relative">
+            <i class="fas fa-shopping-cart text-lg"></i>
+            <span class="text-xs font-medium">Cart</span>
+            <span class="absolute -top-1 right-6 bg-warm-amber text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+        </button>
+        <button class="flex flex-col items-center justify-center space-y-1 text-gray-500 hover:text-royal-blue transition-colors">
+            <i class="fab fa-whatsapp text-lg"></i>
+            <span class="text-xs font-medium">WhatsApp</span>
+        </button>
+    </div>
+</nav>
+<!-- @END_COMPONENT: MobileBottomNav -->
+
+<!-- @COMPONENT: WhatsAppFloatingButton [floating action button for customer support] -->
+<button class="fixed bottom-20 md:bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full shadow-lg hover:bg-green-600 transition-colors z-40 flex items-center justify-center group" 
+        data-event="click:openWhatsApp">
+    <i class="fab fa-whatsapp text-2xl"></i>
+    <span class="absolute right-16 bg-dark-slate text-white px-3 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+        Chat with us
+    </span>
+</button>
+<!-- @END_COMPONENT: WhatsAppFloatingButton -->
+
+<script>
+(function() {
+    'use strict';
+    
+    // @STATE: cartItems:array = []
+    // @STATE: wishlistItems:array = []
+    
+    // TODO: Implement cart functionality
+    // TODO: Implement wishlist functionality
+    // TODO: Implement product filtering and search
+    // TODO: Implement WhatsApp integration
+    // TODO: Implement admin panel functionality
+    // TODO: Implement user authentication
+    // TODO: Implement product detail modal/page
+    // TODO: Implement size chart functionality
+    // TODO: Implement newsletter subscription
+    
+    // Basic interaction handlers for demo purposes
+    document.addEventListener('DOMContentLoaded', function() {
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.fa-bars');
+        if (mobileMenuButton) {
+            mobileMenuButton.addEventListener('click', function() {
+                // TODO: Implement mobile menu toggle
+                console.log('Mobile menu clicked');
+            });
+        }
+        
+        // WhatsApp button functionality
+        const whatsappButton = document.querySelector('[data-event="click:openWhatsApp"]');
+        if (whatsappButton) {
+            whatsappButton.addEventListener('click', function() {
+                // TODO: Open WhatsApp with pre-filled message
+                const message = "Hi! I'm interested in your products. Can you help me?";
+                const phoneNumber = "919876543210";
+                const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+            });
+        }
+        
+        // Product card click handlers
+        const productCards = document.querySelectorAll('[data-bind^="product"]');
+        productCards.forEach(card => {
+            card.addEventListener('click', function() {
+                // TODO: Navigate to product detail page
+                console.log('Product clicked:', this.dataset.bind);
+            });
+        });
+        
+        // Newsletter subscription
+        const subscribeButton = document.querySelector('button:contains("Subscribe")');
+        // TODO: Implement newsletter subscription logic
+        
+        // Cart and wishlist updates
+        // TODO: Implement cart/wishlist state management
+        
+    });
+    
+})();
+</script>
+
+<style>
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom focus styles for accessibility */
+button:focus,
+input:focus,
+a:focus {
+    outline: 2px solid #FFB300;
+    outline-offset: 2px;
+}
+
+/* Animation for better UX */
+.group:hover .group-hover\:scale-105 {
+    transform: scale(1.05);
+}
+
+/* Loading skeleton for better perceived performance */
+.skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+</style>
+
+</body>
+</html>
